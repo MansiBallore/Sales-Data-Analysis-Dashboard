@@ -70,7 +70,7 @@ The SQL file contains dashboard-aligned business queries for:
 
 ## 📸 Dashboard Screenshots
 ### 📊 Executive Overview
-![Page 1](images/page1_Executive_Overview.png)
+![Page 1](images/Page1_Executive_Overview.png)
 
 ### 👥 Customer & Regional Insights
 ![Page 2](images/page2_customer_region.png)
